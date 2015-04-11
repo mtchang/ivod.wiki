@@ -1,0 +1,5 @@
+* 之前寫的 IVOD 電腦端立院IVOD下載器 http://blog.jangmt.com/2014/10/ivod-gui-win-protable.html
+* 上面有很多問題回報，在慢慢修正這些問題並且釋出。
+* TODO:
+# IVOD bug fix
+# 直接提供網路版的下載
